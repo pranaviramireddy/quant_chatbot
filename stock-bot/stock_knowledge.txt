@@ -1,0 +1,53 @@
+What is a Stock?
+A stock is a small piece of ownership in a company. When you buy a stock, you become a part-owner, or shareholder.
+
+What is a Stock Market?
+The stock market is a place (either physical or online) where people can buy and sell stocks.
+
+What is a Price-to-Earnings (P/E) Ratio?
+A P/E ratio is a price tag on a company's future earnings. It shows how much investors are willing to pay for each unit of currency of a company's profit.
+* **Ideal Condition:** A P/E ratio lower than its industry average or its own historical average might suggest the stock is **undervalued** and could be a good buy. A P/E ratio that is very high might mean the stock is **overvalued**, but it could also mean investors have very high expectations for the company's growth.
+
+What is a Price-to-Book (P/B) Ratio?
+This compares the stock's price to the value of a company's assets (like its cash and buildings).
+* **Ideal Condition:** A P/B ratio below 1 can mean a company is trading for less than its physical assets are worth. This can be a sign that the stock is **undervalued** and might be a good opportunity to buy.
+
+What is Market Capitalization (Market Cap)?
+This is the total value of a company on the stock market.
+* **Ideal Condition:** There is no single "ideal" market cap. Large-cap stocks (with high market caps) are usually stable, while small-cap stocks (with low market caps) have more room to grow but are also riskier.
+
+What is Earnings Per Share (EPS)?
+This is the company's profit divided by the total number of its shares.
+* **Ideal Condition:** Look for companies where the EPS is consistently **increasing** over time. This shows that the company is becoming more profitable.
+
+What is Dividend Yield?
+This is a percentage that shows how much of a company's stock price it pays back to you as a dividend each year.
+* **Ideal Condition:** A high dividend yield can be attractive for investors seeking regular income. However, make sure the company can sustainably pay this dividend.
+
+What is a 52-Week High and Low?
+This is the highest and lowest price a stock has traded at in the last 52 weeks (one year).
+* **Ideal Condition:** When a stock's price is close to its 52-week low, it might be a good time to consider buying if you believe the company is strong and the drop is temporary. When a stock hits a new 52-week high, it can indicate strong momentum, but also that it might be a risky time to buy.
+
+What is Face Value?
+This is the original value of a share, which is set when a company first issues it.
+* **Ideal Condition:** Face value is mostly used for accounting and has no bearing on whether to buy or sell. The market price is the important number.
+
+What is a Stop-Loss Order?
+A stop-loss order sells your stock automatically if the price drops to a certain level.
+* **Ideal Condition:** Use this to protect your investment from a sudden drop in price. It is a key tool for managing risk.
+
+What are Revenue and Profit?
+Revenue is all the money a business makes, while profit is what's left after all expenses are paid.
+* **Ideal Condition:** Look for companies where **both** revenue and profit are consistently growing. This shows the company is both expanding its sales and managing its costs well.
+
+What is a "Pump and Dump" Anomaly?
+This is a stock market trick where a group of people inflates a stock's price and then sells it all at once for a huge profit.
+* **Ideal Condition:** Avoid stocks that are being heavily promoted on social media by unknown sources, especially if there is no news about the company to justify the price increase. This is a sign of a potential pump and dump.
+
+How to Read Basic Stock Charts
+Stock charts show you how a stock's price has changed over time.
+* **Ideal Condition:** Look for a consistent **upward trend** over a long period. This indicates a strong and healthy company. Be cautious of stocks with sharp, unpredictable price swings.
+
+What is Trading Volume?
+This is the total number of shares that are bought and sold in a day.
+* **Ideal Condition:** High trading volume is generally good because it means there is a lot of interest in the stock and it is easy to buy or sell your shares without affecting the price too much.
